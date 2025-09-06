@@ -10,7 +10,7 @@ fun main() {
     for (char in 'A'..'z'){
         var count = 0
         for (c in text){
-            if (c == char){
+            if (c == char) {
                 count++
             }
         }
